@@ -17,8 +17,7 @@
 <style>
 /* ============================================================
    Seoul Desk — Korea-local concierge · landing page MVP
-   Single-file build · no backend · preview copy
-   LAUNCH TODOs are marked with "LAUNCH TODO" comments below.
+   Single-file build · no backend · live Gumroad checkout ($19 / $29 / $49)
    ============================================================ */
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
@@ -166,9 +165,6 @@ h2{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.9rem,3.6vw,2.
   .pricing-grid{grid-template-columns:minmax(0,1fr);max-width:540px;margin-inline:auto;gap:26px}
 }
 .pricing-note{margin:22px 0 0;max-width:760px;font-size:.86rem;line-height:1.6;color:var(--ink-3)}
-/* PREVIEW ONLY: remove this dashed note once real Gumroad checkout URLs are wired to the tier buttons. */
-.preview-flag{display:block;margin-top:12px;padding:12px 14px;border:1px dashed var(--line-2);border-radius:12px;background:var(--sand);color:var(--ink-2);font-size:.82rem}
-.preview-flag strong{color:var(--ink)}
 
 .promise{position:relative;display:flex;align-items:flex-start;gap:18px;margin-top:30px;padding:26px 28px;border-radius:var(--radius);background:var(--accent);color:#F6FAF8;overflow:hidden}
 .promise::after{content:"";position:absolute;right:-70px;top:-90px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.15),transparent 70%);pointer-events:none}
@@ -231,10 +227,10 @@ h2{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.9rem,3.6vw,2.
 .request-points{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:10px}
 .request-points li{position:relative;padding-left:20px;font-size:.93rem;line-height:1.55;color:var(--ink-2)}
 .request-points li::before{content:"";position:absolute;left:0;top:.58em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
-.preview-note{margin:0;padding:16px 18px;border:1px dashed var(--line-2);border-radius:14px;background:var(--sand);font-size:.86rem;line-height:1.6;color:var(--ink-2)}
-.preview-note strong{color:var(--ink)}
-.preview-note a,.output-note a,.footer-note a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(15,92,92,.35);overflow-wrap:anywhere}
-.preview-note a:hover,.output-note a:hover,.footer-note a:hover{border-bottom-color:var(--accent)}
+.form-note{margin:0;padding:16px 18px;border:1px dashed var(--line-2);border-radius:14px;background:var(--sand);font-size:.86rem;line-height:1.6;color:var(--ink-2)}
+.form-note strong{color:var(--ink)}
+.form-note a,.output-note a,.footer-note a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(15,92,92,.35);overflow-wrap:anywhere}
+.form-note a:hover,.output-note a:hover,.footer-note a:hover{border-bottom-color:var(--accent)}
 .form-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,3vw,32px);box-shadow:var(--shadow-2);min-width:0}
 .field{display:grid;gap:7px;margin-bottom:16px;min-width:0}
 .field label{font-size:.8rem;font-weight:600;letter-spacing:.02em;color:var(--ink)}
@@ -403,7 +399,6 @@ h2{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.9rem,3.6vw,2.
       </header>
 
       <div class="pricing-grid">
-        <!-- LAUNCH TODO: replace href="#request" on the CTA below with the Gumroad product URL for "Call & Book — $19" -->
         <article class="tier" id="tier-call">
           <h3 class="tier-name">Call &amp; Book</h3>
           <p class="tier-price"><span class="amt">$19</span><span class="per">one-time · flat fee</span></p>
@@ -413,10 +408,9 @@ h2{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.9rem,3.6vw,2.
             <li>Written English confirmation: time, address, directions, cancellation rule</li>
             <li>Result within 24 hours (KST business hours)</li>
           </ul>
-          <a class="btn btn-ghost btn-block tier-cta" href="#request" data-package="call">Request Call &amp; Book</a>
+          <a class="btn btn-ghost btn-block tier-cta" href="https://ravenous166.gumroad.com/l/qcnbwk" target="_blank" rel="noopener noreferrer" data-package="call">Buy Call &amp; Book — $19</a>
         </article>
 
-        <!-- LAUNCH TODO: replace href="#request" on the CTA below with the Gumroad product URL for "Check & Ask — $29" -->
         <article class="tier tier--featured" id="tier-check">
           <span class="tier-badge">Most popular</span>
           <h3 class="tier-name">Check &amp; Ask</h3>
@@ -428,10 +422,9 @@ h2{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.9rem,3.6vw,2.
             <li>Written summary + screenshots</li>
             <li>Result within 24 hours (KST business hours)</li>
           </ul>
-          <a class="btn btn-primary btn-block tier-cta" href="#request" data-package="check">Request Check &amp; Ask</a>
+          <a class="btn btn-primary btn-block tier-cta" href="https://ravenous166.gumroad.com/l/zuwsmx" target="_blank" rel="noopener noreferrer" data-package="check">Buy Check &amp; Ask — $29</a>
         </article>
 
-        <!-- LAUNCH TODO: replace href="#request" on the CTA below with the Gumroad product URL for "3-Task Seoul Bundle — $49" -->
         <article class="tier" id="tier-bundle">
           <h3 class="tier-name">3-Task Seoul Bundle</h3>
           <p class="tier-price"><span class="amt">$49</span><span class="per">one-time · flat fee</span></p>
@@ -442,13 +435,12 @@ h2{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.9rem,3.6vw,2.
             <li>One thread, one point of contact for the whole trip</li>
             <li>All results in English within 24 hours (KST business hours)</li>
           </ul>
-          <a class="btn btn-ghost btn-block tier-cta" href="#request" data-package="bundle">Request the Bundle</a>
+          <a class="btn btn-ghost btn-block tier-cta" href="https://ravenous166.gumroad.com/l/bijldn" target="_blank" rel="noopener noreferrer" data-package="bundle">Buy the Bundle — $49</a>
         </article>
       </div>
 
       <p class="pricing-note">
-        Every request is flat-fee and paid once, upfront. We only take on what we can actually complete.
-        <span class="preview-flag"><strong>Preview build:</strong> checkout links are not live yet. The package buttons above take you to the request form below, and a secure payment link is sent once we confirm your request is in scope.</span>
+        Every request is flat-fee and paid once, upfront. We only take on what we can actually complete. Checkout is handled securely by Gumroad in USD — your card details never touch this site.
       </p>
 
       <div class="promise">
@@ -479,7 +471,7 @@ h2{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.9rem,3.6vw,2.
         <li class="step">
           <span class="step-num" aria-hidden="true">02</span>
           <h3>Pay securely upfront</h3>
-          <p>We check that your request fits the service, then send a secure checkout link for the flat fee. Refunded in full if the booking or check cannot be completed.</p>
+          <p>Pick your tier and check out through Gumroad for the flat fee. Not sure your request fits? Send it first and we'll confirm before you pay. Refunded in full if the booking or check cannot be completed.</p>
         </li>
         <li class="step">
           <span class="step-num" aria-hidden="true">03</span>
@@ -524,7 +516,7 @@ h2{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.9rem,3.6vw,2.
 
       <p class="privacy-line">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
-        <span>We never ask for your ID documents, card numbers, or banking logins. Payment happens only through our checkout link, and we only need the name the booking should go under.</span>
+        <span>We never ask for your ID documents, card numbers, or banking logins. Payment happens only through our secure Gumroad checkout, and we only need the name the booking should go under.</span>
       </p>
     </div>
   </section>
@@ -544,7 +536,7 @@ h2{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.9rem,3.6vw,2.
         </details>
         <details>
           <summary>How do I pay, and when?</summary>
-          <p>After you send your request, we check that it's within scope and send a secure checkout link. You pay the flat fee upfront by card. If we can't complete the task, that amount comes back to you in full. No subscription, no stored card details with us.</p>
+          <p>Check out directly through the Gumroad links in Pricing — you pay the flat fee upfront by card. Not sure your request fits? Send it first and we'll confirm it's in scope before you pay. If we can't complete the task, that amount comes back to you in full. No subscription, no stored card details with us.</p>
         </details>
         <details>
           <summary>How fast will I get an answer?</summary>
@@ -576,9 +568,9 @@ h2{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.9rem,3.6vw,2.
         <ul class="request-points">
           <li>Not sure which tier fits? Pick “Not sure yet” and we'll tell you before you pay.</li>
           <li>Include a link or place name, and the date/time you want if it's a booking.</li>
-          <li>You'll get a checkout link only after we confirm your request is in scope.</li>
+          <li>Not sure your request is in scope? Send it first and we'll confirm before you pay — or check out directly on Gumroad from Pricing.</li>
         </ul>
-        <p class="preview-note"><strong>Preview build.</strong> This form has no backend yet — it does not send anything. After you generate your message, copy it or email it to <a href="mailto:seouldesk00@gmail.com">seouldesk00@gmail.com</a>. Secure checkout links are sent once we confirm your request is in scope.</p>
+        <p class="form-note"><strong>This form doesn't send anything by itself.</strong> It runs entirely in your browser. After you generate your message, copy it or email it to <a href="mailto:seouldesk00@gmail.com">seouldesk00@gmail.com</a>. Ready to pay? Use the Gumroad checkout links in <a href="#pricing">Pricing</a>.</p>
       </div>
 
       <div class="form-card">
@@ -621,7 +613,7 @@ h2{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.9rem,3.6vw,2.
 
           <p class="form-error" id="form-error" role="alert" hidden></p>
           <button type="submit" class="btn btn-primary btn-block" id="generate-btn">Generate my inquiry message</button>
-          <p class="form-foot">Preview only: this form runs in your browser and sends nothing.</p>
+          <p class="form-foot">This form runs in your browser and sends nothing — use Copy or Email message to send it yourself.</p>
         </form>
 
         <div class="output" id="output" hidden aria-live="polite">
@@ -629,7 +621,7 @@ h2{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.9rem,3.6vw,2.
             <h3>Your message is ready to copy</h3>
             <span class="pill">Not sent</span>
           </div>
-          <p class="output-note"><strong>Nothing was sent.</strong> This preview has no backend. Copy the message below and send it to <a href="mailto:seouldesk00@gmail.com">seouldesk00@gmail.com</a> — or press <strong>Email message</strong> to open it in your mail app.</p>
+          <p class="output-note"><strong>Nothing was sent.</strong> This form has no backend. Copy the message below and send it to <a href="mailto:seouldesk00@gmail.com">seouldesk00@gmail.com</a> — or press <strong>Email message</strong> to open it in your mail app.</p>
           <label class="sr-only" for="output-text">Generated inquiry message</label>
           <textarea id="output-text" class="output-text" readonly rows="13"></textarea>
           <div class="output-actions">
@@ -665,7 +657,7 @@ h2{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.9rem,3.6vw,2.
     </div>
     <p class="footer-note">
       Seoul Desk is an independent concierge service based in Seoul. It is not affiliated with any restaurant, clinic, marketplace, or platform mentioned, including Bunjang and Karrot.<br>
-      © 2026 Seoul Desk · Contact: <a href="mailto:seouldesk00@gmail.com">seouldesk00@gmail.com</a> · Preview build — checkout links will be added before launch.
+      © 2026 Seoul Desk · Contact: <a href="mailto:seouldesk00@gmail.com">seouldesk00@gmail.com</a> · Secure checkout via Gumroad.
     </p>
   </div>
 </footer>
@@ -696,7 +688,7 @@ h2{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.9rem,3.6vw,2.
   var copyStatus = document.getElementById('copy-status');
   var DESK_EMAIL = 'seouldesk00@gmail.com';
 
-  // Tier buttons jump to #request and preselect the matching service.
+  // Tier buttons open the Gumroad checkout in a new tab and also preselect the matching service in the request form.
   Array.prototype.forEach.call(document.querySelectorAll('a[data-package]'), function (link) {
     link.addEventListener('click', function () {
       var pkg = link.getAttribute('data-package');
@@ -723,7 +715,7 @@ h2{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.9rem,3.6vw,2.
     lines.push('What I need:');
     lines.push(val(needEl) || '(not given)');
     lines.push('');
-    lines.push('Please confirm this is in scope and send me the secure checkout link. Thanks!');
+    lines.push('Please confirm this is in scope and let me know the next step. Thanks!');
     return lines.join('\n');
   }
 
