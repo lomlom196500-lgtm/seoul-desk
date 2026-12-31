@@ -26,10 +26,12 @@ We never use your identity or ours to pass Korean phone or resident-ID verificat
 
 ## This repository
 
-Two self-contained static pages (no backend, no build step), served on Netlify:
+Four self-contained static pages (no backend, no build step), served on Netlify:
 
 - [`index.html`](index.html) — the Seoul Desk landing page: <https://seoul-desk.netlify.app/>
 - [`import-check/index.html`](import-check/index.html) — free 2027 Korea ECCS checklist & import pre-check: <https://seoul-desk.netlify.app/import-check/>
+- [`korea-pccc-guide/index.html`](korea-pccc-guide/index.html) — 2027 Korea PCCC & ECCS customs guide for overseas stores: <https://seoul-desk.netlify.app/korea-pccc-guide/>
+- [`seoul-clinic-booking/index.html`](seoul-clinic-booking/index.html) — booking a Seoul clinic or 1-chair salon without a Korean phone number: <https://seoul-desk.netlify.app/seoul-clinic-booking/>
 
 The request form builds a message in your browser and sends nothing.
 
