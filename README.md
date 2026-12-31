@@ -26,10 +26,12 @@ We never use your identity or ours to pass Korean phone or resident-ID verificat
 
 ## This repository
 
-A single static landing page: [`index.html`](index.html), published with GitHub Pages at
-<https://lomlom196500-lgtm.github.io/seoul-desk/>.
+Two self-contained static pages (no backend, no build step), served on Netlify:
 
-The page is self-contained (no backend, no build step). The request form builds a message in your browser and sends nothing.
+- [`index.html`](index.html) — the Seoul Desk landing page: <https://seoul-desk.netlify.app/>
+- [`import-check/index.html`](import-check/index.html) — free 2027 Korea ECCS checklist & import pre-check: <https://seoul-desk.netlify.app/import-check/>
+
+The request form builds a message in your browser and sends nothing.
 
 ---
 
